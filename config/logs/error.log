@@ -1,0 +1,138 @@
+[23-Aug-2025 09:56:20 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config/includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:56:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config/includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:56:36 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:56:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:56:36 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:56:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:34 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:35 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:35 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:36 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:57:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:49 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:49 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:49 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config../includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 09:58:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config../includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:95
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(2): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 95
+[23-Aug-2025 10:08:16 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config/includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 102
+[23-Aug-2025 10:08:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config/includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:102
+Stack trace:
+#0 C:\xampp\htdocs\mas\user\dashboard.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 102
+[23-Aug-2025 10:08:17 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config/includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 102
+[23-Aug-2025 10:08:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config/includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:102
+Stack trace:
+#0 C:\xampp\htdocs\mas\user\dashboard.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 102
+[23-Aug-2025 10:08:18 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config/includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 102
+[23-Aug-2025 10:08:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config/includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:102
+Stack trace:
+#0 C:\xampp\htdocs\mas\user\dashboard.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 102
+[23-Aug-2025 10:08:23 Asia/Jakarta] PHP Warning:  require_once(C:\xampp\htdocs\mas\config/includes/auth.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\mas\config\db.php on line 102
+[23-Aug-2025 10:08:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\mas\config/includes/auth.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\mas\config\db.php:102
+Stack trace:
+#0 C:\xampp\htdocs\mas\index.php(3): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\mas\config\db.php on line 102
